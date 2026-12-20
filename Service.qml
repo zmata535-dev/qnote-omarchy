@@ -147,6 +147,10 @@ Item {
     function open(): void { root.openQNote() }
     function close(): void { root.closeQNote() }
     function toggleSide(): void { root.toggleQNoteSide() }
+    function openOtherSide(): void {
+      root.toggleQNoteSide()
+      root.openQNote()
+    }
     function toggle(): string {
       root.toggleQNote()
       return root.qNote && (root.qNote.opened || root.qNote.openPending) ? "open" : "closed"
