@@ -12,11 +12,11 @@ Install the plugin from GitHub and place its widget in the right bar section:
 omarchy plugin add https://github.com/zmata535-dev/qnote-omarchy.git --section right
 ```
 
-The plugin ID is `zm-qnote`. To place the widget later or move it to another
+The plugin ID is `io.github.zmata535-dev.qnote`. To place the widget later or move it to another
 bar section, run:
 
 ```sh
-omarchy bar put zm-qnote --section right
+omarchy bar put io.github.zmata535-dev.qnote --section right
 ```
 
 ## Update
@@ -24,7 +24,7 @@ omarchy bar put zm-qnote --section right
 Update the installed plugin with:
 
 ```sh
-omarchy plugin update zm-qnote
+omarchy plugin update io.github.zmata535-dev.qnote
 ```
 
 ## Remove
@@ -32,7 +32,7 @@ omarchy plugin update zm-qnote
 Remove the plugin with:
 
 ```sh
-omarchy plugin remove zm-qnote
+omarchy plugin remove io.github.zmata535-dev.qnote
 ```
 
 Removing the plugin leaves your notes in `~/.config/omarchy/qnotes.json` and
@@ -43,7 +43,7 @@ the saved panel side and note view in `~/.config/omarchy/qnote-settings.json`.
 Click the QNote bar widget or toggle the panel from a terminal:
 
 ```sh
-omarchy-shell zm-qnote toggle
+omarchy-shell io.github.zmata535-dev.qnote toggle
 ```
 
 To control it with keyboard shortcuts, add these to
@@ -51,8 +51,8 @@ To control it with keyboard shortcuts, add these to
 saved side with **Super+Alt+N**:
 
 ```lua
-o.rebind("SUPER + N", "QNote", "omarchy-shell zm-qnote toggle")
-o.bind("SUPER + ALT + N", "Toggle QNote side", "omarchy-shell zm-qnote toggleSide")
+o.rebind("SUPER + N", "QNote", "omarchy-shell io.github.zmata535-dev.qnote toggle")
+o.bind("SUPER + ALT + N", "Toggle QNote side", "omarchy-shell io.github.zmata535-dev.qnote toggleSide")
 ```
 
 When QNote is open, use **Up** and **Down** to select a note and **Ctrl+Tab** to

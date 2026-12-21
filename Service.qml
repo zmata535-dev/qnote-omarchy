@@ -143,7 +143,7 @@ Item {
   }
 
   Io.IpcHandler {
-    target: "zm-qnote"
+    target: "io.github.zmata535-dev.qnote"
     function open(): void { root.openQNote() }
     function close(): void { root.closeQNote() }
     function toggleSide(): void { root.toggleQNoteSide() }
